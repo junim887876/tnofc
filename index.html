@@ -37,7 +37,7 @@
       --spring: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    * {
+- {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -303,7 +303,7 @@
     }
 
     /* ==========================================
-       1. TELA DE LOGIN
+1. TELA DE LOGIN
        ========================================== */
     #view-login {
       min-height: 100dvh;
@@ -532,7 +532,7 @@
     }
 
     /* ==========================================
-       2. HEADER GLASS & KPI DASHBOARD
+2. HEADER GLASS & KPI DASHBOARD
        ========================================== */
     .glass-header {
       position: sticky;
@@ -733,7 +733,7 @@
     }
 
     /* ==========================================
-       3. CARDS DE OBRAS & EQUIPE
+3. CARDS DE OBRAS & EQUIPE
        ========================================== */
     .main-scroll {
       max-width: 600px;
@@ -967,7 +967,7 @@
     }
 
     /* ==========================================
-       4. MODAIS BOTTOM SHEET GLASS
+4. MODAIS BOTTOM SHEET GLASS
        ========================================== */
     .modal-backdrop {
       position: fixed;
@@ -1099,7 +1099,7 @@
   </div>
 
   <!-- ==========================================
-       1. TELA DE LOGIN (PROPRIETÁRIO)
+1. TELA DE LOGIN (PROPRIETÁRIO)
        ========================================== -->
   <section id="view-login" class="view">
     <div class="login-container glass-panel">
@@ -1145,7 +1145,7 @@
   </section>
 
   <!-- ==========================================
-       2. PAINEL PRINCIPAL DO PROPRIETÁRIO
+2. PAINEL PRINCIPAL DO PROPRIETÁRIO
        ========================================== -->
   <section id="view-dono" class="view hidden">
     <header class="glass-header">
@@ -1297,7 +1297,7 @@
   </section>
 
   <!-- ==========================================
-       3. MODAL NOVA / EDITAR OBRA (OS)
+3. MODAL NOVA / EDITAR OBRA (OS)
        ========================================== -->
   <div id="modal-obra" class="modal-backdrop hidden">
     <div class="glass-sheet">
@@ -1868,7 +1868,7 @@
       document.getElementById("kpi-concluidas").textContent = concluidas;
 
       const filtradas = listaObras.filter(o => {
-        if (filtroAtual === "Todas") return true;
+        if (filtroAtual === "Todas") return o.status !== "Concluida";
         if (filtroAtual === "Ativas") return o.status === "Em Andamento" || o.status === "A Caminho";
         return o.status === filtroAtual;
       });
